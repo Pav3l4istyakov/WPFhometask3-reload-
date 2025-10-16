@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPFhometask3(reload)", "WPFhometask3(reload).csproj", "{4CCFAAD3-5A70-412C-AB88-B820AEC2D188}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4CCFAAD3-5A70-412C-AB88-B820AEC2D188}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CCFAAD3-5A70-412C-AB88-B820AEC2D188}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CCFAAD3-5A70-412C-AB88-B820AEC2D188}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CCFAAD3-5A70-412C-AB88-B820AEC2D188}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {53BE7A58-0D75-4A5C-BBF6-396603216FB5}
+	EndGlobalSection
+EndGlobal

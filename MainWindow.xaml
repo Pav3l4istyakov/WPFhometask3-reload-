@@ -1,0 +1,47 @@
+﻿<Window x:Class="WPFhometask3_reload_.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFhometask3_reload_"
+        mc:Ignorable="d"
+          Title="Список дел" Height="450" Width="800" Background="#FFFDFAF1">
+    <Grid>
+        <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <CheckBox x:Name="checkBoxAddToDo" Content="Добавление новых дел" Checked="CheckBoxAddToDo_Checked" Unchecked="CheckBoxAddToDo_Unchecked" Margin="5,5,5,5" Grid.Column="1" HorizontalAlignment="Right" />
+        <ListBox x:Name="listToDo" Grid.Row="1" Grid.Column="0" Background="#FDF5DF" Margin="5" ItemsSource="{Binding ToDoList}">
+        <ListBox.ItemTemplate>
+        <DataTemplate>
+        <StackPanel>
+        <TextBlock Text="{Binding Title}" FontWeight="Bold" />
+        <TextBlock Text="{Binding DueDate, StringFormat=dd.MM.yyyy}" />
+        <TextBlock Text="{Binding Description}" TextWrapping="Wrap"/>
+        </StackPanel>
+        </DataTemplate>
+        </ListBox.ItemTemplate>
+        </ListBox>
+        <GroupBox x:Name="groupBoxToDo" Header="Добавить новое дело" Grid.Row="1" Grid.Column="1" Visibility="Collapsed" Margin="5">
+        <StackPanel>
+        <Label Content="Название:" />
+        <TextBox x:Name="titleToDo" />
+        <Label Content="Дата выполнения:" />
+        <DatePicker x:Name="dateToDo" />
+         <Label Content="Описание:" />
+         <TextBox x:Name="descriptionToDo" TextWrapping="Wrap" AcceptsReturn="True" />
+        </StackPanel>
+        </GroupBox>
+
+       <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.ColumnSpan="2" HorizontalAlignment="Center">
+       <Button x:Name="buttonAdd" Content="Добавить дело" Background="#5EBEC4" Margin="5" Click="ButtonAdd_Click"/>
+       <Button x:Name="buttonDelete" Content="Удалить дело" Background="#5EBEC4" Margin="5" Click="ButtonDelete_Click"/>
+      </StackPanel>
+    </Grid>
+</Window>
